@@ -1,0 +1,22 @@
+[Unit]
+Description=DX Commander Discord DX Cluster Bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=dxcommander
+Group=dxcommander
+WorkingDirectory=/opt/dxcommander
+EnvironmentFile=/opt/dxcommander/.env
+ExecStart=/opt/dxcommander/venv/bin/python /opt/dxcommander/app/dxcommander.py
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/dxcommander/data
+
+[Install]
+WantedBy=multi-user.target
