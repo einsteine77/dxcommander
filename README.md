@@ -178,3 +178,7 @@ Refresh `cty.dat` now and then. AD1C updates it before major contests and DXpedi
 MIT. See [LICENSE](LICENSE).
 
 73 de N2UGS
+
+---
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/jmedinacs)
